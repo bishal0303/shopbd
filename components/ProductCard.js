@@ -5,7 +5,7 @@ export default function ProductCard({ product }) {
   return (
     <Link
       href={`/products/${product._id}`}
-      className="product-card-link group overflow-hidden rounded-2xl border border-gray-200/80 bg-white shadow-[0_3px_14px_-10px_rgba(24,37,31,0.35)] hover:-translate-y-1 hover:border-green-200 hover:shadow-[0_18px_36px_-22px_rgba(24,37,31,0.38)]"
+      className="group overflow-hidden rounded-2xl border border-gray-200/80 bg-white shadow-[0_3px_14px_-10px_rgba(24,37,31,0.35)] hover:-translate-y-1 hover:shadow-[0_18px_36px_-22px_rgba(24,37,31,0.38)] transition-all duration-300"
     >
       <div className="overflow-hidden bg-gray-100">
         <img
